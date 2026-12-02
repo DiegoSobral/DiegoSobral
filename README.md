@@ -14,6 +14,8 @@ Alredy worked into Deloitte - Petrobras and Delfia - Telefônica(Vivo) ServiceNo
 <hr>
 <br>
 
+### 📊📈 GitHub Stats
+
 <div>
   <a href="https://github.com/DiegoSobral">
     <img height="180em" src="https://SEU-PROJETO.vercel.app/api?username=DiegoSobral&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
@@ -22,6 +24,8 @@ Alredy worked into Deloitte - Petrobras and Delfia - Telefônica(Vivo) ServiceNo
 </div>
 
 <br>
+
+### 🖥️🖱️ Career Languages
 
 <div style="display: inline_block">
   <img align="center" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" />
