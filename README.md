@@ -36,11 +36,15 @@ Alredy worked into Deloitte - Petrobras and Delfia - Telefônica(Vivo) ServiceNo
 
 ### 🛠️ ServiceNow Ecosystem
 
+### 🛠️ ServiceNow Ecosystem
+
 <div>
   <img src="https://img.shields.io/badge/ServiceNow-293E40?style=for-the-badge&logo=servicenow&logoColor=81B5A1" alt="ServiceNow" />
+  <img src="https://img.shields.io/badge/Platform_Analytics-81B5A1?style=for-the-badge&logo=servicenow&logoColor=293E40" alt="Platform Analytics" />
   <img src="https://img.shields.io/badge/ITSM-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="ITSM" />
-  <img src="https://img.shields.io/badge/Flow_Designer-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Flow Designer" />
-  <img src="https://img.shields.io/badge/Service_Portal-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Service Portal" />
-  <img src="https://img.shields.io/badge/Glide_API_%26_REST-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Glide API and REST" />
+  <img src="https://img.shields.io/badge/Incident_Management-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Incident Management" />
+  <img src="https://img.shields.io/badge/Service_Catalog-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Service Catalog" />
   <img src="https://img.shields.io/badge/CMDB-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="CMDB" />
+  <img src="https://img.shields.io/badge/Flow_Designer-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="Flow Designer" />
+  <img src="https://img.shields.io/badge/REST_API_%26_Integrations-1a1b27?style=for-the-badge&logoColor=7aa2f7" alt="REST API and Integrations" />
 </div>
