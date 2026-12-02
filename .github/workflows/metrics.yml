@@ -2,9 +2,11 @@ name: GitHub Metrics
 
 on:
   schedule:
-    # Atualiza automaticamente todos os dias às 03:00 (UTC)
     - cron: "0 3 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
@@ -17,6 +19,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: DiegoSobral
           template: classic
           filename: github-metrics.svg
