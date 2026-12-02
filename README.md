@@ -8,7 +8,8 @@
 
  I started my studies in programming in January 2019.
 
- At the moment I am focused on learning new things and gaining experience in the area.
+ At the moment I am Developer of ServiceNow into @Delfiatech and i has experience into some modules and tools of platform.
+ Alredy worked into Deloitte - Petrobras and Delfia - Telefônica(Vivo) ServiceNow Projects.
  
  ##
  <br>
